@@ -9,13 +9,11 @@ Project Type: Personal Portfolio Website
 This Website is a simple and responsive website created to introduce myself, showcase my skills, presents my made school projects, and provide my contact information. The website serves as a personal online profile where everyone can learn more about my background as an student that had a lot of resposibilities, explore the projects I have created, and see the technologies and skills I am currently learning. It is designed with a clean layout, purple color theme as my favorite, and simple navigation to make the website easy to browse.
 
 # 2. Website Concept and Purpose
-The main purpose of this website is to create an online portfolio that represents my background, interests, skills, and experiences as a student. It also serves as a collection of my academic projects and activities related to web development and programming.
+The main purpose of this website is to create an online portfolio that represents my background, interests, skills, and experiences as a student. Also to share my knowledge with you on how to create in this kind of a website, that clean, smooth and
+not to much design.
 
 # Target Users
-The website is intended for:
-- Teachers and instructors who want to view my academic work.
-- Fellow students interested in my projects.
-- Everyone that has willing to learn and get ideas from the website i created.
+The website is intended for Teachers and instructors who want to view my academic work. Fellow students interested in my projects. Also, everyone that has willing to learn and get ideas from the website i created.
 
 # 3. Key Features
 
@@ -132,13 +130,11 @@ The personal portfolio website should now be displayed.
 
 # Known Limitations
 The website has the following limitations:
-1. The website is primarily designed as a personal portfolio and does not include user registration or login functionality.
+1. The website is primarily designed as a personal portfolio only.
 2. The project section currently displays sample academic projects and does not have a database connection.
 3. Contact information is displayed on the website, but there is no built-in contact form or messaging system.
 4. The automatic Light and Dark Mode depends on the appearance settings of the viewer's device or browser.
-5. Project images must be manually added to the public/images folder.
-6. The website requires a local development server when running the React source code.
-7. Some visual effects may appear differently depending on the visitor's browser and device.
+5. Some visual effects may appear differently depending on the visitor's browser and device.
 
 # Conclusion
 The Niezelle Personal Portfolio Website provides an online space to introduce myself, present my skills, and showcase my academic projects as an Information Technology student. Through the use of React.js, CSS, and JavaScript, I was able to create a responsive website with interactive visual effects and automatic theme adaptation.

@@ -132,7 +132,7 @@ function App() {
 
                             <div className="project-image">
                                 <img
-                                    src="/tricore.png"
+                                    src={`${import.meta.env.BASE_URL}tricore.png`}
                                     alt="TriCore Bookify Project"
                                 />
                                 <div className="image-overlay">
@@ -157,7 +157,7 @@ function App() {
 
                             <div className="project-image">
                                 <img
-                                    src="/website.png"
+                                    src={`${import.meta.env.BASE_URL}website.png`}
                                     alt="Personal Portfolio Website"
                                 />
                                 <div className="image-overlay">
@@ -182,7 +182,7 @@ function App() {
 
                             <div className="project-image">
                                 <img
-                                    src="/management.png"
+                                    src={`${import.meta.env.BASE_URL}management.png`}
                                     alt="Student Information Management System"
                                 />
                                 <div className="image-overlay">
@@ -199,11 +199,8 @@ function App() {
                                     academic performance, and attendance.
                                 </p>
                             </div>
-
                         </div>
-
                     </div>
-
                 </section>
 
                 {/* Contact Section */}

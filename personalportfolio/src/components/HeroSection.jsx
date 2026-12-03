@@ -34,7 +34,7 @@ function HeroSection() {
 
             <div className="hero-image">
                 <img
-                    src="/profile.png"
+                    src={`${import.meta.env.BASE_URL}profile.png`}
                     alt="Niezelle A. Loreto"
                 />
             </div>

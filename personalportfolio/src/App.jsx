@@ -81,33 +81,33 @@ function App() {
                         <h2>Skills</h2>
                         <p>What I use and practice every day</p>
                     </div>
-
+                    
                     <div className="card-grid">
                         <InfoCard
                             title="Basic Coding"
                             text="HTML, CSS"
-                            image="/coding.png"
+                            image={`${import.meta.env.BASE_URL}coding.png`}
                             details="I have basic knowledge of HTML and CSS. I use HTML to create the structure of a webpage and CSS to add colors, styles, and layouts."
                         />
 
                         <InfoCard
                             title="Web Design"
                             text="Layout and visual design"
-                            image="/design.png"
+                            image={`${import.meta.env.BASE_URL}design.png`}
                             details="I can create simple website designs by arranging images, text, colors, and other elements. I enjoy making websites clean and easy to use."
                         />
 
                         <InfoCard
                             title="Leadership"
                             text="Teamwork and responsibility"
-                            image="/leadership.png"
+                            image={`${import.meta.env.BASE_URL}leadership.png`}
                             details="I can work with other people, share ideas, communicate, and take responsibility when completing group tasks."
                         />
 
                         <InfoCard
                             title="Time Management"
                             text="Balancing school, work, and personal life"
-                            image="/time.png"
+                            image={`${import.meta.env.BASE_URL}time.png`}
                             details="I manage my time by organizing my tasks, setting priorities, and completing important activities on schedule."
                         />
                     </div>

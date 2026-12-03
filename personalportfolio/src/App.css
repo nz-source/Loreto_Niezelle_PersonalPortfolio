@@ -750,227 +750,201 @@ a {
 
 /*AUTOMATIC DARK MODE FOLLOWS DEVICE APPEARANCE*/
 @media (prefers-color-scheme: dark) {
-
-    :root {
+    /* DARK MODE */
+    :root[data-theme="dark"] {
         color-scheme: dark;
+        background-color: #100d18;
+        color: #f5edff;
     }
 
-    body {
+    [data-theme="dark"] body {
         background-color: #100d18;
         color: #f5edff;
     }
 
     /* NAVBAR */
-    .navbar {
+    [data-theme="dark"] .navbar {
         background-color: #191322;
         border-bottom-color: #38274d;
     }
 
-    .brand {
+    [data-theme="dark"] .brand {
         color: #c49aff;
     }
 
-    .navbar nav a,
-    .navbar nav a:nth-child(n) {
+    [data-theme="dark"] .navbar nav a {
         color: #d3b5ff;
     }
 
-    .navbar nav a:hover {
+    [data-theme="dark"] .navbar nav a:hover {
         color: #ffffff;
     }
 
     /* HERO */
-    .hero {
-        background: linear-gradient(
-            135deg,
-            #171020,
-            #26183a,
-            #34204e
-        );
+    [data-theme="dark"] .hero {
+        background: linear-gradient(135deg, #171020, #26183a, #34204e);
     }
 
-    .hero-content h1 {
+    [data-theme="dark"] .hero-content h1 {
         color: #f5edff;
     }
 
-    .hero-content h1 span {
+    [data-theme="dark"] .hero-content h1 span {
         color: #bd8aff;
     }
 
-    .hero-tags span {
+    [data-theme="dark"] .hero-tags span {
         background-color: #281c38;
         color: #d3b5ff;
         border-color: #50356e;
     }
 
-    .hero-content p {
+    [data-theme="dark"] .hero-content p {
         color: #c2b3d5;
     }
 
-    .hero-image {
+    [data-theme="dark"] .hero-image {
         border-color: #34204e;
         box-shadow: 18px 18px 0 #7028b8;
     }
 
     /* BUTTONS */
-    .primary-btn {
+    [data-theme="dark"] .primary-btn {
         background-color: #8745df;
         color: #ffffff;
     }
 
-    .primary-btn:hover {
+    [data-theme="dark"] .primary-btn:hover {
         background-color: #a66aee;
     }
 
-    .secondary-btn {
+    [data-theme="dark"] .secondary-btn {
         background-color: #241a32;
         color: #d3b5ff;
         border-color: #8745df;
     }
 
-    .secondary-btn:hover {
+    [data-theme="dark"] .secondary-btn:hover {
         background-color: #8745df;
         color: #ffffff;
     }
 
-    /* GENERAL SECTION HEADINGS */
-    .section-header h2,
-    .projects-header h2,
-    .project-header h2,
-    .contact-header h2 {
+    /* SECTION HEADINGS */
+    [data-theme="dark"] .section-header h2,
+    [data-theme="dark"] .projects-header h2,
+    [data-theme="dark"] .project-header h2,
+    [data-theme="dark"] .contact-header h2 {
         color: #f5edff;
     }
 
-    .section-header p,
-    .projects-header p,
-    .project-header p,
-    .contact-header p {
+    [data-theme="dark"] .section-header p,
+    [data-theme="dark"] .projects-header p,
+    [data-theme="dark"] .project-header p,
+    [data-theme="dark"] .contact-header p {
         color: #bdb0ce;
     }
 
-    .eyebrow {
+    [data-theme="dark"] .eyebrow {
         color: #c49aff;
     }
 
     /* ABOUT */
-    .about-section {
+    [data-theme="dark"] .about-section {
         background-color: #15101e;
     }
 
-    .about-card {
+    [data-theme="dark"] .about-card {
         background-color: #21192d;
         border-color: #403052;
     }
 
-    .about-card:hover {
-        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
-    }
-
-    .about-card p {
+    [data-theme="dark"] .about-card p {
         color: #c2b3d5;
     }
 
-    .about-details strong {
+    [data-theme="dark"] .about-details strong {
         color: #f5edff;
     }
 
-    .about-details span {
+    [data-theme="dark"] .about-details span {
         color: #bdb0ce;
     }
 
     /* SKILLS */
-    .skills-section {
+    [data-theme="dark"] .skills-section {
         background-color: #100d18;
     }
 
-    .skill-card {
+    [data-theme="dark"] .skill-card {
         background-color: #21192d;
         border-color: #403052;
     }
 
-    .skill-card:hover {
-        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
-    }
-
-    .skill-icon {
+    [data-theme="dark"] .skill-icon {
         color: #bd8aff;
     }
 
-    .skill-card h3 {
+    [data-theme="dark"] .skill-card h3 {
         color: #f5edff;
     }
 
-    .skill-card p {
+    [data-theme="dark"] .skill-card p {
         color: #bdb0ce;
     }
 
     /* PROJECTS */
-    .projects-section {
+    [data-theme="dark"] .projects-section {
         background-color: #191322;
     }
 
-    .project-header .eyebrow {
-        color: #c49aff;
-    }
-
-    .project-card {
+    [data-theme="dark"] .project-card {
         background-color: #241b31;
         border-color: #403052;
     }
 
-    .project-card:hover {
+    [data-theme="dark"] .project-card:hover {
         border-color: #a66aee;
-
-        box-shadow:
-            0 20px 40px rgba(0, 0, 0, 0.35),
-            0 0 18px rgba(153, 93, 235, 0.12);
+        box-shadow: 0 20px 40px rgba(0,0,0,.35);
     }
 
-    .project-content h3 {
+    [data-theme="dark"] .project-content h3 {
         color: #f5edff;
     }
 
-    .project-content p {
+    [data-theme="dark"] .project-content p {
         color: #bdb0ce;
     }
 
-    .project-content .project-tech {
+    [data-theme="dark"] .project-content .project-tech {
         color: #d3b5ff;
         background-color: #38264e;
     }
 
     /* CONTACT */
-    .contact-section {
+    [data-theme="dark"] .contact-section {
         background-color: #100d18;
     }
 
-    .contact-card {
+    [data-theme="dark"] .contact-card {
         background-color: #21192d;
         border-color: #403052;
     }
 
-    .contact-card span {
+    [data-theme="dark"] .contact-card span {
         color: #bdb0ce;
     }
 
-    .contact-card p {
+    [data-theme="dark"] .contact-card p {
         color: #f5edff;
     }
 
-    .contact-card:hover {
-        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
-    }
-
     /* FOOTER */
-    .site-footer {
-        background: linear-gradient(
-            135deg,
-            #28183c,
-            #100d18
-        );
+    [data-theme="dark"] .site-footer {
+        background: linear-gradient(135deg, #28183c, #100d18);
     }
 
-    /* SMOOTH THEME TRANSITIONS */
+    /* TRANSITIONS */
+    body,
     .navbar,
     .hero,
     .about-section,
@@ -982,11 +956,10 @@ a {
     .contact-section,
     .contact-card,
     .site-footer {
-        transition:
-            background-color 0.35s ease,
-            border-color 0.35s ease,
-            color 0.35s ease,
-            box-shadow 0.35s ease;
+        transition: background-color .35s ease,
+                    border-color .35s ease,
+                    color .35s ease,
+                    box-shadow .35s ease;
     }
 }
 

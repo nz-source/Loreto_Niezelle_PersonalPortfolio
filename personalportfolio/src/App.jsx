@@ -3,9 +3,35 @@ import Navbar from './components/Navbar';
 import HeroSection from './components/HeroSection';
 import InfoCard from './components/InfoCard';
 import Footer from './components/Footer';
+import { useEffect, useState } from "react";
 
 function App() {
+    const [theme, setTheme] = useState(() => {
+        return localStorage.getItem("theme") ||
+            (window.matchMedia("(prefers-color-scheme: dark)").matches
+                ? "dark"
+                : "light");
+    });
+
+    useEffect(() => {
+        document.documentElement.setAttribute("data-theme", theme);
+        localStorage.setItem("theme", theme);
+    }, [theme]);
+
+    const toggleTheme = () => {
+        setTheme(prev => prev === "dark" ? "light" : "dark");
+    };
+
     return (
+    <>
+            {/* Put your existing website content here */}
+
+            <button className="theme-toggle" onClick={toggleTheme}>
+                {theme === "dark" ? "☀️ Light Mode" : "🌙 Dark Mode"}
+            </button>
+
+            {/* Rest of your website */}
+
         <div className="app-shell">
 
             {/* Navigation Bar */}
@@ -250,6 +276,7 @@ function App() {
             <Footer />
 
         </div>
+    </>
     );
 }
 

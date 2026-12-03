@@ -1,4 +1,4 @@
-function Navbar() {
+function Navbar({ theme, toggleTheme }) {
     return (
         <header className="navbar">
             <a href="#home" className="brand">
@@ -11,6 +11,16 @@ function Navbar() {
                 <a href="#skills">Skills</a>
                 <a href="#projects">Projects</a>
                 <a href="#contact">Contact</a>
+
+                <button
+                    className="theme-toggle"
+                    type="button"
+                    onClick={toggleTheme}
+                    aria-label="Toggle color theme"
+                    title={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+                >
+                    {theme === "dark" ? "☀️" : "🌙"}
+                </button>
             </nav>
         </header>
     );

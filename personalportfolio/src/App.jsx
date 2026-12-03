@@ -7,10 +7,10 @@ import { useEffect, useState } from "react";
 
 function App() {
     const [theme, setTheme] = useState(() => {
-        return localStorage.getItem("theme") ||
-            (window.matchMedia("(prefers-color-scheme: dark)").matches
-                ? "dark"
-                : "light");
+    return localStorage.getItem("theme") ||
+        (window.matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light");
     });
 
     useEffect(() => {
@@ -19,23 +19,16 @@ function App() {
     }, [theme]);
 
     const toggleTheme = () => {
-        setTheme(prev => prev === "dark" ? "light" : "dark");
+        setTheme(current =>
+            current === "dark" ? "light" : "dark"
+        );
     };
 
     return (
-    <>
-            {/* Put your existing website content here */}
-
-            <button className="theme-toggle" onClick={toggleTheme}>
-                {theme === "dark" ? "☀️ Light Mode" : "🌙 Dark Mode"}
-            </button>
-
-            {/* Rest of your website */}
-
         <div className="app-shell">
 
             {/* Navigation Bar */}
-            <Navbar />
+            <Navbar theme={theme} toggleTheme={toggleTheme} />
 
             <main>
 
@@ -276,7 +269,6 @@ function App() {
             <Footer />
 
         </div>
-    </>
     );
 }
 
